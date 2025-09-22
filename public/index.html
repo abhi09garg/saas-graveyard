@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SaaS Graveyard Hunter — Upload CSV</title>
+  <style>
+    body { font-family: Inter, system-ui, Arial; max-width:800px; margin:40px auto; padding:20px; }
+    .card { border:1px solid #e6e9ee; padding:18px; border-radius:12px; box-shadow: 0 6px 20px rgba(25,40,60,0.04); }
+    input[type=file] { display:block; margin-top:12px; }
+    table { width:100%; border-collapse:collapse; margin-top:16px; }
+    th,td { padding:8px; border-bottom:1px solid #f0f2f5; text-align:left }
+    .candidate { background:#fff8f0 }
+  </style>
+</head>
+<body>
+  <h1>SaaS Graveyard Hunter — Upload CSV</h1>
+  <div class="card">
+  <p>Upload a CSV of subscriptions. Sample columns: <code>vendor,cost_per_month,active_users,last_login_date</code></p>
+  <input id="file" type="file" accept=".csv" />
+  <button id="upload">Upload & Analyze</button>
+  <button id="downloadPdf" style="display:none; margin-top:10px;">Download PDF</button>
+  <div id="result"></div>
+</div>
+
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
